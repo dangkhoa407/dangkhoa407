@@ -35,7 +35,7 @@
 <table width="100%">
   <tr>
     <td width="55%" valign="top">
-      <h3>⚡ Engineering From Silicon to Cloud</h3>
+      <h3>⚡ Introduces</h3>
       <p>Xin chào, tôi là <b>Nguyễn Thành Đăng Khoa</b> — sinh viên Công nghệ Thông tin tại <b>Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (FIT - HCMUS)</b>.</p>
       <p>Tôi đam mê xây dựng các hệ thống kết nối giữa thế giới vật lý và phần mềm thông minh:</p>
       <ul>
